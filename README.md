@@ -1,12 +1,13 @@
 # Product Sales Strategy Analysis
 
 **Author:** Grace Eneh Ogwuche  
-**Tools:** Python (`pandas`), Jupyter Notebook, Data Visualization  
+**Tools:** Python (`pandas`), Jupyter Notebook, Data Visualisation  
 
 ---
 
 ## 📌 Project Overview
-This project analyzes sales records for a newly launched line of stationery products across **15,000 customers**. The company tested three sales outreach methods over a six-week period—**Email**, **Call**, and **Email + Call**—to determine which strategy drives the most unit sales and revenue.
+Six weeks after launching a new line of creative office stationery, Pens and Printers tested three distinct customer outreach strategies: Email, Call, and Email + Call, across 15,000 customers. This project validates and cleans the raw sales data, evaluates revenue and unit sales performance across channels and over time, and delivers data-backed recommendations along with a core weekly metric to maximise revenue while minimising sales team effort.
+
 
 ---
 
@@ -14,7 +15,7 @@ This project analyzes sales records for a newly launched line of stationery prod
 The raw dataset (`product_sales.csv`) contains **15,000 rows and 8 columns** (`week`, `sales_method`, `customer_id`, `nb_sold`, `revenue`, `years_as_customer`, `nb_site_visits`, `state`). The following validation and cleaning steps were performed:
 
 1. **Missing Value Imputation:** Identified **1,074 missing values (>5%)** in the `revenue` column and applied **mean imputation** (rounded to 2 decimal places). Verified zero missing values across all remaining columns.
-2. **Category Standardization:** Standardized inconsistent casing and spelling in `sales_method` (such as `email` and `em + call`) into three clean categories: `Call`, `Email`, and `Email + Call`.
+2. **Category Standardisation:** Standardised inconsistent casing and spelling in `sales_method` (such as `email` and `em + call`) into three clean categories: `Call`, `Email`, and `Email + Call`.
 3. **Data Type Verification:** Confirmed `week`, `nb_sold`, `years_as_customer`, `nb_site_visits`, and `revenue` are numeric, and formatted `sales_method`, `customer_id`, and `state` as string/character types.
 
 ---
@@ -45,7 +46,7 @@ The raw dataset (`product_sales.csv`) contains **15,000 rows and 8 columns** (`w
 ---
 
 ## 📁 Repository Structure
-* `notebooks/product_sales_analysis.ipynb` — Full Jupyter Notebook containing the report, data validation steps, and Python code.
+* `notebooks/product_sales_analysis.ipynb` - Full Jupyter Notebook containing the report, data validation steps, and Python code.
 * `data/product_sales.csv` — Raw dataset (15,000 customer records).
 * `images/` — Exported PNG charts referenced in the notebook and README.
 * `reports/` — Final PDF report and presentation slides.
